@@ -1,0 +1,8 @@
+[web]
+web-container ansible_connection=docker
+
+[app]
+app-container ansible_connection=docker
+
+[db]
+db-container ansible_connection=docker

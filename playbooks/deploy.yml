@@ -1,0 +1,21 @@
+- hosts: db
+  become: false
+  roles:
+    - db
+
+- hosts: app
+  become: false
+  roles:
+    - app
+
+- hosts: web
+  become: false
+  roles:
+    - web
+- hosts: all
+  become: true
+  serial: 1
+  roles:
+    - db
+    - app
+    - web
